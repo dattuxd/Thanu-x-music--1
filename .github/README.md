@@ -10,7 +10,7 @@
 
 
 <p align="center">
-  <img src="https://graph.org/file/657982067208bfb42ab986373069b6a0dfd7ef2.jpg">
+  <img src="https://graph.org/file/e521e651092fa3d675022-a40a2936082fc4a405.jpg">
 </p>
 
 <h3 align="center">
