@@ -10,7 +10,7 @@ load_dotenv()
 API_ID = int(getenv("API_ID", "27639080"))
 API_HASH = getenv("API_HASH", "5c10faa5b68227793d5f9084106c6f24")
 # Get your token from @BotFather on Telegram.
-BOT_TOKEN = getenv("BOT_TOKEN", "7500951257:AAFwz8XYQ_bFBjiqcFeE9yN0QfU3-Kl6gik")
+BOT_TOKEN = getenv("BOT_TOKEN", "9274024551:AAFMU9BRu2j926wHYB5GIv6q-8vV4Bo7w70")
 # Get your MongoDB URI from cloud.mongodb.com
 MONGO_DB_URI = getenv("MONGO_DB_URI", "mongodb+srv://VamsixD:VamsixD@vamsi.x7gyybv.mongodb.net/?retryWrites=true&w=majority")
 
