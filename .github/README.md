@@ -24,7 +24,7 @@
 </p>
 
 <p align="center">
-<a href="https://t.me/TeluguTelegramFriends"><img src="https://img.shields.io/badge/-Support%20Group-blue.svg?style=for-the-badge&logo=Telegram"></a>
+<a href="https://t.me/TeluguFriiends"><img src="https://img.shields.io/badge/-Support%20Group-blue.svg?style=for-the-badge&logo=Telegram"></a>
 </p>
 
 <p align="center">
