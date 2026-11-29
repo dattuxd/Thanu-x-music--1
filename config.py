@@ -8,7 +8,7 @@ load_dotenv()
 
 # Get this value from my.telegram.org/apps
 API_ID = int(getenv("API_ID", "22952243"))
-API_HASH = getenv("API_HASH", "96e93b11c6afd88caa694f0894c3be5c")
+API_HASH = getenv("API_HASH", "5c10faa5b68227793d5f9084106c6f24")
 # Get your token from @BotFather on Telegram.
 BOT_TOKEN = getenv("BOT_TOKEN", "7500951257:AAFwz8XYQ_bFBjiqcFeE9yN0QfU3-Kl6gik")
 # Get your MongoDB URI from cloud.mongodb.com
